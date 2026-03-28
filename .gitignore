@@ -1,0 +1,23 @@
+node_modules
+build
+
+# Environment variables
+.env
+.env.test
+
+# Databases
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Prisma generated client
+/src/generated/prisma
+
+# Editor / tool configuration
+.claude/
+
+# Development reference assets
+figma-exports/
+
+claude.md
